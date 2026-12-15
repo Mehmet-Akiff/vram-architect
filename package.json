@@ -1,0 +1,18 @@
+{
+  "name": "vram-architect",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "homepage": "https://mehmet-akiff.github.io/vram-architect/",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "test": "vitest run",
+    "preview": "vite preview"
+  },
+  "devDependencies": {
+    "typescript": "^5.7.3",
+    "vite": "^6.1.0",
+    "vitest": "^3.0.5"
+  }
+}
